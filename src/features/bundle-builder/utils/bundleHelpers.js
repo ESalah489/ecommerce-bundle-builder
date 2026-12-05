@@ -1,3 +1,6 @@
+
+import { SHIPPING } from "../../../shared/utils/constants.js";
+
 export function getProductQuantity(product, selection) {
   if (!selection) return 0;
   if (product.variants?.length) {
@@ -54,12 +57,18 @@ export function calculateOrderSummary(productsByCategory, selections) {
   });
 
   const savings = Math.max(compareAtTotal - subtotal, 0);
-  const shipping = subtotal === 0 || subtotal >= 100 ? 0 : 7.99;
+  const isFree = subtotal >= SHIPPING.FREE_THRESHOLD;
+  const shipping = isFree ? 0 : SHIPPING.COST;
+  const shippingCost = SHIPPING.COST;
+
+
   return {
     subtotal,
     compareAtTotal,
     savings,
     shipping,
+    isFreeShipping: isFree,
+    shippingCost: shippingCost,
     total: subtotal + shipping
   };
 }

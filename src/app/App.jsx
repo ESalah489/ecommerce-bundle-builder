@@ -7,7 +7,7 @@ export default function App() {
   return (
     <ErrorBoundary>
       <AppProviders>
-        <main className="mx-auto flex w-full max-w-[1280px] flex-col sm:gap-4 sm:p-3 md:p-6 lg:flex-row lg:items-start lg:gap-6">
+        <main className="mx-auto flex w-full max-w-[1280px] flex-col md:gap-4 md:p-3 lg:p-6 lg:flex-row lg:items-start lg:gap-6">
           <div className="min-w-0 lg:flex-1">
             <BundleBuilder />
           </div>

@@ -1,25 +1,39 @@
 import Shapping from "../../../assets/icons/Shapping.svg";
 
-export default function ShippingInfo({ total, limit = 1000 }) {
-  const isFreeShipping = total >= parseFloat(limit);
-
+export default function ShippingInfo({ isFree, cost }) {
 
   return (
-    <div className=" flex items-center pt-5 justify-between gap-[4px]">
-      <div className=" flex items-center  gap-[12px] w-[60%] ">
-        <div className="grid h-[41px] w-[41px] flex-[0_0_41px] shrink-0 place-items-center overflow-hidden rounded-lg bg-[#f1f4f8]">
-          <img src={Shapping} className="h-full w-full object-contain" alt="" onError={(event) => { event.currentTarget.style.display = "none"; }} />
+    <div className="flex items-center justify-between gap-1 pt-5">
+      <div className="flex w-[60%] items-center gap-3">
+        <div className="grid h-[41px] w-[41px] shrink-0 place-items-center overflow-hidden rounded-lg bg-[#f1f4f8]">
+          <img
+            src={Shapping}
+            className="h-full w-full object-contain"
+            alt=""
+            onError={(e) => { e.currentTarget.style.display = "none"; }}
+          />
         </div>
-        <h3 className="font-[400] text-[12px]  sm:text-[14px] font-gilroyMedium   leading-[16px] tracking-[0.5%] text-LargeText">Fast Shipping</h3>
+        <h3 className="font-gilroyMedium text-[12px] font-[400] leading-[16px] text-LargeText md:text-[18px] lg:text-[14px]">
+          Fast Shipping
+        </h3>
       </div>
-      <div className="flex flex-col gap-1  w-[20%] ">
-        {isFreeShipping && (
-          <span className="font-[400] text-[12px]  sm:text-[14px] text-end font-gilroySemiBold leading-[16px] tracking-[0.5%] text-Active ">
-            FREE
+
+      <div className="flex w-[25%] flex-col items-end gap-1">
+        {isFree ? (
+          <div className="flex gap-[3px] md:gap-[10px] lg:gap-[3px] flex-col md:flex-row lg:flex-col items-center justify-center">
+            <span className="font-gilroyMedium text-[12px] md:text-[16px] lg:text-[14px] line-through leading-[12px] text-LargeText/60 md:text-[14px] lg:text-[11px]">
+              ${cost.toFixed(2)}
+            </span>
+            <span className="font-gilroySemiBold text-[12px] md:text-[16px] lg:text-[14px] leading-[16px] text-Active md:text-[16px] lg:text-[14px]">
+              FREE
+            </span>
+          </div>
+        ) : (
+          <span className="font-gilroySemiBold text-[12px] md:text-[16px] lg:text-[14px] leading-[16px] text-LargeText md:text-[16px] lg:text-[14px]">
+            ${cost.toFixed(2)}
           </span>
         )}
       </div>
     </div>
-
   );
 }

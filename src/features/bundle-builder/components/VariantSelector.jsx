@@ -36,7 +36,7 @@ export default function VariantSelector({ product }) {
   };
 
   return (
-    <div className="flex flex-col gap-3  ">
+    <div className="flex flex-col gap-3 ">
       <div
         className="flex flex-wrap gap-1.5  w-full  "
         role="radiogroup"
@@ -67,16 +67,16 @@ export default function VariantSelector({ product }) {
         })}
       </div>
 
-      <div className="flex items-center gap-10 justify-between ">
+      <div className="flex items-center  justify-between  ">
         <div className="w-[80px]">
           <QuantityStepper
-          value={activeQty}
-          onChange={handleQuantityChange}
-          ariaLabel={`${product.name} ${activeVariant?.name ?? ""} quantity`}
-        />
+            value={activeQty}
+            onChange={handleQuantityChange}
+            ariaLabel={`${product.name} ${activeVariant?.name ?? ""} quantity`}
+          />
         </div>
         <div className=" flex justify-end ">
-          <ProductPrice product={product} />
+          <ProductPrice product={product} className=" gap-[3px] " />
         </div>
       </div>
     </div>

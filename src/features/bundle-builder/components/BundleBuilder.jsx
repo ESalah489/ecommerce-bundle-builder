@@ -21,10 +21,10 @@ export default function BundleBuilder() {
 
   return (
     <section className="min-w-0 ">
-      <div className="w-full  sm:hidden  my-[20px] ">
+      <div className="w-full  md:hidden   my-[20px] ">
         <h2 className="font-[400] text-[31.88px] font-gilroyBold  leading-[110.00000000000001%] text-center -tracking-[0.06px] text-LargeText">Let’s get started!</h2>
       </div>
-      <div className="grid sm:gap-[13px] ">
+      <div className="grid   ">
         {steps.map((step, index) => {
           const open = state.activeStep === step.id;
           const next = steps[index + 1];
@@ -39,20 +39,19 @@ export default function BundleBuilder() {
               totalSteps={steps.length}
               count={count}
               header={
-                <div className="flex items-center justify-between gap-3   ">
-                  <div className="flex flex-col items-start gap-[5px]  ">
-                    <div className={`min-w-0 flex gap-2`}>
+                <div className="flex items-center   justify-between gap-3   ">
+                  <div className="">
+                    <div className={`min-w-0 flex gap-2 items-center`}>
                       <img
                         src={step.Icon}
                         alt=""
-                        className="h-5 w-5 shrink-0"
+                        className="h-5 w-5 md:h-[30px] md:w-[30px] lg:w-5  lg:h-5  shrink-0"
                       />
-                      <span className="block font-[400] text-[18px] sm:text-[22px] font-GilroySemiBold  leading-[100%] tracking-[0px] text-LargeText ">
+                      <span className="block font-[400] text-[18px] lg:text-[22px] md:text-[28px] font-GilroySemiBold  leading-[100%] tracking-[0px] text-LargeText ">
                         {step.title}
                       </span>
                     </div>
                   </div>
-
                 </div>
               }
             >

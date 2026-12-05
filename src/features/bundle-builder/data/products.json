@@ -1,105 +1,171 @@
 {
   "cameras": [
     {
-      "id": "indoor-camera",
-      "name": "Indoor Camera",
-      "description": "Keep an eye on every corner with crisp HD video and smart alerts.",
-      "image": "/src/assets/images/image 13.png",
-      "price": 79,
-      "compareAtPrice": 99,
-      "discount": 20,
-      "learnMore": "Compact indoor monitoring with motion detection and two-way audio.",
+      "id": "wyze-cam-v4",
+      "name": "Wyze Cam v4",
+      "description": "The clearest Wyze Cam ever made.",
+      "image": "/src/assets/images/products/1.png",
+      "price": 27.98,
+      "compareAtPrice": 35.98,
+      "discount": 22,
       "variants": [
-        { "id": "white", "name": "White", "color": "#f2f0eb" },
-        { "id": "black", "name": "Black", "color": "#292929" }
+        {
+          "id": "white",
+          "name": "White",
+          "color": "#ffffff",
+          "image": "/src/assets/images/products/filters/1white.png"
+        },
+        {
+          "id": "grey",
+          "name": "Grey",
+          "color": "#9ca3af",
+          "image": "/src/assets/images/products/filters/1gray.png"
+        },
+        {
+          "id": "black",
+          "name": "Black",
+          "color": "#1f1f1f",
+          "image": "/src/assets/images/products/filters/1black.png"
+        }
       ]
     },
     {
-      "id": "outdoor-camera",
-      "name": "Outdoor Camera",
-      "description": "Weather-ready protection with powerful night vision.",
-      "image": "/src/assets/images/images 13.png",
-      "price": 129,
-      "compareAtPrice": 159,
-      "discount": 19,
-      "learnMore": "Designed for outdoor coverage with weather-resistant construction.",
+      "id": "wyze-cam-pan-v3",
+      "name": "Wyze Cam Pan v3",
+      "description": "360° pan and 180° tilt security camera.",
+      "image": "/src/assets/images/products/2.png",
+      "price": 34.98,
+      "compareAtPrice": 37.98,
+      "discount": 22,
       "variants": [
-        { "id": "white", "name": "White", "color": "#f2f0eb" },
-        { "id": "black", "name": "Black", "color": "#292929" }
+        {
+          "id": "white",
+          "name": "White",
+          "color": "#ffffff",
+          "image": "/src/assets/images/products/filters/2white.png"
+        },
+        {
+          "id": "black",
+          "name": "Black",
+          "color": "#1f1f1f",
+          "image": "/src/assets/images/products/filters/2black.png"
+        }
       ]
     },
     {
-      "id": "video-doorbell",
-      "name": "Video Doorbell",
-      "description": "See who's there and answer your door from anywhere.",
-      "image": "/src/assets/images/image 13.png",
-      "price": 99,
-      "compareAtPrice": 119,
-      "discount": 17,
-      "learnMore": "Get instant visitor alerts and talk to guests from your phone."
+      "id": "wyze-cam-floodlight-v2",
+      "name": "Wyze Cam Floodlight v2",
+      "description": "2K floodlight camera with a 140° wide-angle view for your garage.",
+      "image": "/src/assets/images/products/3.png",
+      "price": 69.98,
+      "compareAtPrice": 89.98,
+      "discount": 22,
+      "variants": [
+        {
+          "id": "white",
+          "name": "White",
+          "color": "#ffffff",
+          "image": "/src/assets/images/products/filters/3white.png"
+        },
+        {
+          "id": "black",
+          "name": "Black",
+          "color": "#1f1f1f",
+          "image": "/src/assets/images/products/filters/3black.png"
+        }
+      ]
+    },
+    {
+      "id": "wyze-duo-cam-doorbell",
+      "name": "Wyze Duo Cam Doorbell",
+      "description": "Two cameras. Two views. Double the porch protection.",
+      "image": "/src/assets/images/products/4.png",
+      "price": 69.98
+    },
+    {
+      "id": "wyze-battery-cam-pro",
+      "name": "Wyze Battery Cam Pro",
+      "description": "Protect anywhere. See everything in 2.5K HDR. No power outlet or electrician needed.",
+      "image": "/src/assets/images/products/5.png",
+      "price": 89.98,
+      "variants": [
+        {
+          "id": "white",
+          "name": "White",
+          "color": "#ffffff",
+          "image": "/src/assets/images/products/filters/5white.png"
+        },
+        {
+          "id": "black",
+          "name": "Black",
+          "color": "#1f1f1f",
+          "image": "/src/assets/images/products/filters/5black.png"
+        }
+      ]
     }
   ],
   "plans": [
     {
-      "id": "basic-plan",
-      "name": "Basic Protection Plan",
-      "description": "Essential alerts and app control for your home.",
-      "image": "/src/assets/images/image 13.png",
-      "price": 9,
-      "billing": " / month",
-      "learnMore": "A simple plan for everyday home monitoring."
+      "id": "cam-unlimited",
+      "name": "Cam Unlimited",
+      "description": "Unlimited cloud recordings, person and package detection.",
+      "image": "/src/assets/images/products/plan.svg",
+      "price": 9.99,
+      "compareAtPrice": 12.99,
+      "billing": "/mo"
     },
     {
-      "id": "premium-plan",
-      "name": "Premium Protection Plan",
-      "description": "24/7 professional monitoring and cloud video history.",
-      "image": "/src/assets/images/image 13.png",
-      "price": 19,
-      "billing": " / month",
-      "popular": true,
-      "learnMore": "Advanced protection with professional monitoring and video history."
+      "id": "cam-unlimited-pro",
+      "name": "Cam Unlimited Pro",
+      "description": "Everything in Unlimited plus 24/7 professional monitoring.",
+      "image": "/src/assets/images/products/plan.svg",
+      "price": 19.99,
+      "billing": "/mo",
+      "popular": true
     }
   ],
   "sensors": [
     {
-      "id": "entry-sensor",
-      "name": "Entry Sensor",
-      "description": "Know when a door or window opens.",
-      "image": "/src/assets/images/image 13.png",
-      "price": 29,
-      "compareAtPrice": 39,
-      "discount": 26,
-      "learnMore": "A compact sensor for doors, windows and entry points."
+      "id": "wyze-sense-motion-sensor",
+      "name": "Wyze Sense Motion Sensor",
+      "description": "Detects movement in rooms and hallways.",
+      "image": "/src/assets/images/products/6.svg",
+      "price": 9.98,
+      "compareAtPrice": 11.98
     },
     {
-      "id": "motion-sensor",
-      "name": "Motion Sensor",
-      "description": "Detect movement in important areas of your home.",
-      "image": "/src/assets/images/image 13.png",
-      "price": 39,
-      "compareAtPrice": 49,
-      "discount": 20,
-      "learnMore": "Intelligent motion detection for rooms, hallways and shared spaces."
+      "id": "wyze-sense-hub",
+      "name": "Wyze Sense Hub (Required)",
+      "description": "Connects all of your Wyze sensors to your system.",
+      "image": "/src/assets/images/products/7.svg",
+      "price": 0,
+      "compareAtPrice": 29.99,
+      "required": true
+    },
+    {
+      "id": "wyze-sense-entry-sensor",
+      "name": "Wyze Sense Entry Sensor",
+      "description": "Know when a door or window opens.",
+      "image": "/src/assets/images/products/8.svg",
+      "price": 14.98
     }
   ],
   "accessories": [
     {
-      "id": "yard-sign",
-      "name": "Yard Sign & Decals",
-      "description": "Make it clear that your home is protected.",
-      "image": "/src/assets/images/image 13.png",
-      "price": 0,
-      "learnMore": "A visible deterrent for your property."
+      "id": "wyze-microsd-256gb",
+      "name": "Wyze MicroSD Card (256GB)",
+      "description": "Local storage for continuous recording.",
+      "image": "/src/assets/images/products/9.svg",
+      "price": 20.98
     },
     {
-      "id": "keypad",
-      "name": "Smart Keypad",
-      "description": "Arm and disarm your system with a simple code.",
-      "image": "/src/assets/images/image 13.png",
-      "price": 49,
-      "compareAtPrice": 59,
-      "discount": 17,
-      "learnMore": "Convenient in-home access to your security system."
+      "id": "wyze-solar-panel",
+      "name": "Wyze Solar Panel",
+      "description": "Keep your battery cam powered all year.",
+      "image": "/src/assets/images/products/10.svg",
+      "price": 24.98,
+      "compareAtPrice": 29.98,
+      "discount": 17
     }
   ]
 }
