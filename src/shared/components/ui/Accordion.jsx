@@ -6,7 +6,8 @@ export default function Accordion({ open, onToggle, header, children, stepNumber
       className={`overflow-hidden  flex flex-col gap-[5px]  transition-colors duration-300  ${open ? "border-brand bg-sectionColor rounded-[10px]" : "border-line bg-white"
         }`}
     >
-      <div className="pl-[15px] sm:pt-[13px]  ">
+      <div className={`pl-[15px] transition-[padding] duration-500 ease-[cubic-bezier(0.4,0,0.2,1)] motion-reduce:transition-none sm:pt-[13px] ${open ? "pt-3" : "pt-0"
+        }`}>
         <span className="flex font-[400] text-[10px] sm:text-[12px] font-gilroyMedium uppercase  leading-[100%] tracking-[1.6px] text-smallText ">
           Step {stepNumber} of {totalSteps}
         </span>
