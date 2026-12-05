@@ -19,7 +19,7 @@ export default function ProductCard({ product }) {
 
   return (
     <article
-      className={`relative  min-w-0 h-auto md:h-full lg:h-auto flex md:flex-col lg:flex-row items-center gap-[19px] md:gap-2.5 lg:gap-[19px] overflow-hidden rounded-[10px] p-[11px] bg-white  transition-all duration-200 ${selected
+      className={`relative  min-w-0 h-auto md:h-full lg:h-full flex md:flex-col lg:flex-row items-center gap-[19px] md:gap-2.5 lg:gap-[19px] overflow-hidden rounded-[10px] p-[11px] bg-white  transition-all duration-200 ${selected
         ? "border-Active/70 outline-2 outline-Active/70"
         : "border-line"
         }`}

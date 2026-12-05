@@ -10,7 +10,7 @@ export default function QuantityStepper({
   return (
     <div
       aria-label={ariaLabel}
-      className={`flex w-fit min-w-0 items-center  justify-between rounded-[5px] p-1 ${compact ? "gap-px p-[2px]" : ""
+      className={`flex w-full min-w-0  items-center gap-1  justify-between rounded-[5px] p-1 ${compact ? "gap-px p-[2px]" : ""
         }`}
     >
       <button
