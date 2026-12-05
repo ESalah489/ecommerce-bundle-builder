@@ -24,7 +24,7 @@ export default function ProductCard({ product }) {
         : "border-line"
         }`}
     > {product.discount > 0 && (
-      <span className="absolute left-[10px] top-[10px] z-[2] border-none outline-0 flex gap-2.5 rounded-[10px] bg-Active px-1.5 py-0.5 font-[400] text-[10px]  sm:text-[12px] font-GilroySemiBold  leading-[100%] tracking-[0px] text-White ">
+      <span className="absolute left-[10px] top-[10px] z-[2] border-none outline-0 flex gap-2.5 rounded-[10px] bg-Active px-1.5 py-0.5 font-[400] text-[10px]  sm:text-[12px] font-gilroySemiBold  leading-[100%] tracking-[0px] text-White ">
         Save {product.discount}%
       </span>
     )}
@@ -37,17 +37,17 @@ export default function ProductCard({ product }) {
             onError={() => setImageError(true)}
           />
         ) : (
-          <div className="grid  h-[137px] md:h-[150px] lg:h-[137px] w-[101px] md:w-full lg:w-[101px]  place-items-center p-2 text-center font-[400]  text-[10px]  sm:text-[12px] font-GilroySemiBold  leading-[100%] tracking-[0.6px] text-LargeText ">
+          <div className="grid  h-[137px] md:h-[150px] lg:h-[137px] w-[101px] md:w-full lg:w-[101px]  place-items-center p-2 text-center font-[400]  text-[10px]  sm:text-[12px] font-gilroySemiBold  leading-[100%] tracking-[0.6px] text-LargeText ">
             {product.name}
           </div>
         )}
       </div>
       <div className="flex min-w-0 h-full   w-full flex-col justify-between gap-[10px] ">
         <div className="flex flex-col justify-between  items-start gap-2 ">
-          <h3 className="font-[400]    text-[16px] md:text-[18px] lg:text-[16px] font-GilroySemiBold  leading-[100%] tracking-[0.6px] text-LargeText ">{product.name}</h3>
+          <h3 className="font-[400]    text-[16px] md:text-[18px] lg:text-[16px] font-gilroySemiBold  leading-[100%] tracking-[0.6px] text-LargeText ">{product.name}</h3>
           <p className="font-[400]  text-[10px] md:text-[14px] lg:text-[12px] font-gilroyMedium  leading-[130%] tracking-[0.6px] text-LargeText/75 ">{product.description.slice(0, 65)}
             <button
-              className="font-gilroy text-[10px] md:text-[14px] lg:text-[12px] font-medium leading-[130%] px-1 tracking-[0.6px] text-Active/75 underline decoration-solid decoration-0"
+              className="font-gilroyMedium text-[10px] md:text-[14px] lg:text-[12px] font-medium leading-[130%] px-1 tracking-[0.6px] text-Active/75 underline decoration-solid decoration-0"
               type="button"
             >
               Learn more

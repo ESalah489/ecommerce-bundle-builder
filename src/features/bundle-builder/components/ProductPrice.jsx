@@ -10,7 +10,7 @@ export default function ProductPrice({ product, className, className1, className
           {formatPrice(product.compareAtPrice)}{billing}
         </span>
       )}
-      <span className={` ${className2} ${product.price === 0 ? "font-gilroySemiBold" : "font-GilroyRegula"}  font-[400] text-[12px] md:text-[16px] lg:text-[14px] leading-[100%] tracking-[0.6px] text-AfterDisPrice`}>
+      <span className={` ${className2} ${product.price === 0 ? "font-gilroySemiBold" : "font-gilroyRegular"} font-[400] text-[12px] md:text-[16px] lg:text-[14px] leading-[100%] tracking-[0.6px] text-AfterDisPrice`}>
         {product.price === 0 ? "FREE" : formatPrice(product.price)}{billing}
       </span>
     </div>

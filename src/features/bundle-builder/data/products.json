@@ -35,8 +35,8 @@
       "description": "360° pan and 180° tilt security camera.",
       "image": "/Images/products/2.png",
       "price": 34.98,
-      "compareAtPrice": 37.98,
-      "discount": 22,
+      "compareAtPrice": 39.98,
+      "discount": 12,
       "variants": [
         {
           "id": "white",
@@ -130,8 +130,7 @@
       "name": "Wyze Sense Motion Sensor",
       "description": "Detects movement in rooms and hallways.",
       "image": "/Images/products/6.svg",
-      "price": 9.98,
-      "compareAtPrice": 11.98
+      "price": 59.98
     },
     {
       "id": "wyze-sense-hub",
@@ -156,7 +155,7 @@
       "name": "Wyze MicroSD Card (256GB)",
       "description": "Local storage for continuous recording.",
       "image": "/Images/products/9.svg",
-      "price": 20.98
+      "price": 41.96
     },
     {
       "id": "wyze-solar-panel",

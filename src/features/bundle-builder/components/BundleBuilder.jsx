@@ -47,7 +47,7 @@ export default function BundleBuilder() {
                         alt=""
                         className="h-5 w-5 md:h-[30px] md:w-[30px] lg:w-5  lg:h-5  shrink-0"
                       />
-                      <span className="block font-[400] text-[18px] lg:text-[22px] md:text-[28px] font-GilroySemiBold  leading-[100%] tracking-[0px] text-LargeText ">
+                      <span className="block font-[400] text-[18px] lg:text-[22px] md:text-[28px] font-gilroySemiBold  leading-[100%] tracking-[0px] text-LargeText ">
                         {step.title}
                       </span>
                     </div>
@@ -64,7 +64,7 @@ export default function BundleBuilder() {
                     onClick={() => setStep(next.id)}
                     className="rounded-[7px] border border-Active px-6 py-[5px]  hover:bg-brand-soft"
                   >
-                    <span className="font-[400] text-[16px]  sm:text-[18px] font-GilroySemiBold  leading-[24px] tracking-[0px] text-Active ">
+                    <span className="font-[400] text-[16px]  sm:text-[18px] font-gilroySemiBold  leading-[24px] tracking-[0px] text-Active ">
                       Next: {next.title}
                     </span>
                   </button>
