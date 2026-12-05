@@ -1,0 +1,105 @@
+{
+  "cameras": [
+    {
+      "id": "indoor-camera",
+      "name": "Indoor Camera",
+      "description": "Keep an eye on every corner with crisp HD video and smart alerts.",
+      "image": "/src/assets/images/image 13.png",
+      "price": 79,
+      "compareAtPrice": 99,
+      "discount": 20,
+      "learnMore": "Compact indoor monitoring with motion detection and two-way audio.",
+      "variants": [
+        { "id": "white", "name": "White", "color": "#f2f0eb" },
+        { "id": "black", "name": "Black", "color": "#292929" }
+      ]
+    },
+    {
+      "id": "outdoor-camera",
+      "name": "Outdoor Camera",
+      "description": "Weather-ready protection with powerful night vision.",
+      "image": "/src/assets/images/images 13.png",
+      "price": 129,
+      "compareAtPrice": 159,
+      "discount": 19,
+      "learnMore": "Designed for outdoor coverage with weather-resistant construction.",
+      "variants": [
+        { "id": "white", "name": "White", "color": "#f2f0eb" },
+        { "id": "black", "name": "Black", "color": "#292929" }
+      ]
+    },
+    {
+      "id": "video-doorbell",
+      "name": "Video Doorbell",
+      "description": "See who's there and answer your door from anywhere.",
+      "image": "/src/assets/images/image 13.png",
+      "price": 99,
+      "compareAtPrice": 119,
+      "discount": 17,
+      "learnMore": "Get instant visitor alerts and talk to guests from your phone."
+    }
+  ],
+  "plans": [
+    {
+      "id": "basic-plan",
+      "name": "Basic Protection Plan",
+      "description": "Essential alerts and app control for your home.",
+      "image": "/src/assets/images/image 13.png",
+      "price": 9,
+      "billing": " / month",
+      "learnMore": "A simple plan for everyday home monitoring."
+    },
+    {
+      "id": "premium-plan",
+      "name": "Premium Protection Plan",
+      "description": "24/7 professional monitoring and cloud video history.",
+      "image": "/src/assets/images/image 13.png",
+      "price": 19,
+      "billing": " / month",
+      "popular": true,
+      "learnMore": "Advanced protection with professional monitoring and video history."
+    }
+  ],
+  "sensors": [
+    {
+      "id": "entry-sensor",
+      "name": "Entry Sensor",
+      "description": "Know when a door or window opens.",
+      "image": "/src/assets/images/image 13.png",
+      "price": 29,
+      "compareAtPrice": 39,
+      "discount": 26,
+      "learnMore": "A compact sensor for doors, windows and entry points."
+    },
+    {
+      "id": "motion-sensor",
+      "name": "Motion Sensor",
+      "description": "Detect movement in important areas of your home.",
+      "image": "/src/assets/images/image 13.png",
+      "price": 39,
+      "compareAtPrice": 49,
+      "discount": 20,
+      "learnMore": "Intelligent motion detection for rooms, hallways and shared spaces."
+    }
+  ],
+  "accessories": [
+    {
+      "id": "yard-sign",
+      "name": "Yard Sign & Decals",
+      "description": "Make it clear that your home is protected.",
+      "image": "/src/assets/images/image 13.png",
+      "price": 0,
+      "learnMore": "A visible deterrent for your property."
+    },
+    {
+      "id": "keypad",
+      "name": "Smart Keypad",
+      "description": "Arm and disarm your system with a simple code.",
+      "image": "/src/assets/images/image 13.png",
+      "price": 49,
+      "compareAtPrice": 59,
+      "discount": 17,
+      "learnMore": "Convenient in-home access to your security system."
+    }
+  ]
+}

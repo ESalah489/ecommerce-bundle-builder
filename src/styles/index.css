@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "GilroyMedium";
+  src: url("../assets/fonts/Gilroy/Gilroy-Medium.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "GilroySemiBold";
+  src: url("../assets/fonts/Gilroy/Gilroy-SemiBold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "GilroyRegular";
+  src: url("../assets/fonts/Gilroy/Gilroy-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "GilroyBold";
+  src: url("../assets/fonts/Gilroy/Gilroy-Bold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "GilroyRegularItalic";
+  src: url("../assets/fonts/Gilroy/Gilroy-RegularItalic.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "TTNormsRegular";
+  src: url("../assets/fonts/TTNorms/TTNormsRegular.ttf") format("truetype");
+}
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  background: #fff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+@theme inline {
+  --color-sectionColor: #EDF4FF;
+  --color-smallText: #484848;
+  --color-LargeText: #0B0D10;
+  --color-Active: #4E2FD2;
+  --color-Border: #1F1F1F;
+  --color-Black: #000000;
+  --color-White: #ffffff;
+  --color-ActiveBR: #0AA288;
+  --color-ActiveBG: #1DF0BB;
+  --color-NonActiveBR: #CCCCCC;
+  --color-ButtonBR: #E6EBF0;
+  --color-QunMButtonT: #CED6DE;
+  --color-QunPButtonBG: #F0F4F7;
+  --color-QunPButtonT: #525963;
+  --color-DisPrice: #D8392B;
+  --color-AfterDisPrice: #575757;
+  --color-ReviwTi: #A8B2BD;
+  --color-RevPrice: #6F7882;
+
+  --font-gilroyMedium: "GilroyMedium";
+  --font-gilroySemiBold: "GilroySemiBold";
+  --font-gilroyRegular: "GilroyRegular";
+  --font-gilroyBold: "GilroyBold";
+  --font-gilroyRegularItalic: "GilroyRegularItalic";
+  --font-ttNormsRegular: "TTNormsRegular";
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: .4;
+}
+
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid transparent;
+  border-radius: 4px;
+}
+
+.btn-primary {
+  color: #fff;
+  background: #4E2FD2;
+}
