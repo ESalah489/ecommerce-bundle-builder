@@ -55,7 +55,7 @@ const itemCount = rows.reduce(
         </div>
         <div className="">
           <SatisfactionGuarantee summary={summary} />
-          <div className="flex flex-col gap-1">
+          <div className="flex flex-col gap-2">
             <CheckoutButton total={summary.total} itemCount={itemCount}  />
             <button className="flex  underline text-center justify-center " type="button" onClick={saveCurrentBundle}>
               <span className="font-[400] text-[12px] md:text-[14px] items-end font-gilroyRegularItalic  leading-[120%] -tracking-[0.02%] text-smallText">{saved ? "System saved" : "Save my system for later"}</span>
