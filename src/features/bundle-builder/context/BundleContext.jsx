@@ -1,6 +1,6 @@
-import { createContext, useEffect, useMemo, useReducer } from "react";
+import { createContext,  useMemo, useReducer } from "react";
 import { initialBundle } from "../data/initialBundle";
-import { loadBundle, saveBundle } from "../../../services/storageService";
+import { loadBundle } from "../../../services/storageService";
 
 export const BundleContext = createContext(null);
 
@@ -33,15 +33,6 @@ function bundleReducer(state, action) {
     case "SET_ACTIVE_STEP":
       return { ...state, activeStep: action.payload };
 
-    case "RESTORE_BUNDLE":
-      return {
-        activeStep: action.payload.activeStep ?? initialBundle.activeStep,
-        selections: action.payload.selections ?? initialBundle.selections
-      };
-
-    case "RESET_BUNDLE":
-      return initialBundle;
-
     default:
       return state;
   }
@@ -49,16 +40,17 @@ function bundleReducer(state, action) {
 
 function getInitialState() {
   const saved = loadBundle();
-  return saved ? { ...initialBundle, ...saved } : initialBundle;
+  const selections =
+    saved?.selections && typeof saved.selections === "object"
+      ? saved.selections
+      : initialBundle.selections;
+
+  return { ...initialBundle, selections };
 }
 
 export function BundleProvider({ children }) {
   const [state, dispatch] = useReducer(bundleReducer, undefined, getInitialState);
 
-  useEffect(() => {
-    const saved = loadBundle();
-    if (saved) saveBundle(state);
-  }, [state]);
 
   const value = useMemo(() => ({ state, dispatch }), [state]);
 

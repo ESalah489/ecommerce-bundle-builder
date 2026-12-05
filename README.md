@@ -1,16 +1,72 @@
-# React + Vite
+# Ecommerce Bundle Builder
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A multi-step bundle builder with a live review panel, built with React, Vite and Tailwind CSS.
+Shoppers pick cameras, a plan, sensors and accessories, and see their total update in real time.
 
-Currently, two official plugins are available:
+## Run it
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```bash
+git clone <your-repo-url>
+npm install
+npm run dev
+```
 
-## React Compiler
+Open the URL printed in the terminal (usually http://localhost:5173).
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Features
+
+- 4-step accordion (cameras, plan, sensors, extra protection). Step 1 is open on load.
+- Variant selector: every color has its own quantity, and the card stepper edits the selected color.
+- Review panel shows one line per variant with a quantity above zero.
+- Card steppers and review steppers share the same state, so they always stay in sync.
+- Total, savings and shipping recalculate live. Shipping is free above a threshold.
+- "Save my system for later" stores the configuration in `localStorage` and restores it on reload.
+- Responsive layout for mobile, tablet and desktop.
+
+## Project structure
+
+```
+public/
+  favicon.svg
+  images/products/        cameras, plans, sensors, accessories
+
+src/
+  app/
+    App.jsx
+    AppProviders.jsx
+    ErrorBoundary.jsx
+  assets/icons/           step icons and shipping icon
+  features/
+    bundle-builder/
+      components/         BundleBuilder, ProductGrid, ProductCard,
+                          ProductPrice, VariantSelector
+      context/            BundleContext (reducer + provider)
+      data/               products.json, initialBundle.js
+      hooks/              useBundle
+      utils/              bundleHelpers
+    review/
+      components/         ReviewPanel, ReviewSection, ReviewItem,
+                          ShippingInfo, SatisfactionGuarantee
+    checkout/
+      components/         CheckoutButton
+  shared/
+    components/
+      ui/                 Accordion, QuantityStepper, HighlightWord , Button
+    utils/                constants
+  services/               storageService (localStorage)
+  styles/                 index.css (Tailwind + design tokens)
+  main.jsx
+```
+
+## Data
+
+All products come from `src/features/bundle-builder/data/products.json`.
+
+- Each product has `id`, `name`, `description`, `image` and `price`.
+- Optional fields: `compareAtPrice`, `discount`, `variants`, `billing` (for plans), `required`, `popular`.
+- Each variant has `id`, `name`, `color` and an optional `image`.
+- Shipping settings (`cost`, `freeThreshold`) live at the top of the same file.
+- The starting selection is defined in `initialBundle`
+
