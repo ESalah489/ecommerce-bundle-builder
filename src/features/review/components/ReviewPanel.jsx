@@ -29,13 +29,13 @@ const itemCount = rows.reduce(
   0
 );
   return (
-    <aside className="sticky top-[15px]  md:rounded-t-[10px] md:rounded-b-[0px] lg:rounded-t-[10px] lg:rounded-b-[10px]   bg-sectionColor px-[15px] sm:px-5 py-[15px] shadow-[0_8px_30px_#1b2c4410]">
-      <div className="flex flex-col md:px-[20px] px-0 lg:px-0 md:flex-row lg:flex-col justify-betwee gap-0 lg:gap-0  md:gap-[52px] w-full overflow-hidden">
+    <aside className="sticky top-[15px]  md:rounded-t-[10px] md:rounded-b-[0px] lg:rounded-t-[10px] lg:rounded-b-[10px]   bg-sectionColor  py-[15px] shadow-[0_8px_30px_#1b2c4410]">
+      <div className="flex flex-col md:px-[20px]  md:pt-[20px] pb-[31px] lg:pt-0 px-0 lg:px-0 md:flex-row lg:flex-col justify-betwee gap-0 lg:gap-0  md:gap-[52px] w-full overflow-hidden">
         <div className="">
-          <div className=" w-full md:hidden lg:flex flex">
+          <div className=" w-full md:hidden lg:flex flex  px-[15px]">
             <p className="font-[400] text-[10px]  sm:text-[12px] font-gilroyMedium uppercase  leading-[100%] tracking-[1.6px] text-smallText ">Review</p>
           </div>
-          <div className="flex  flex-col  pt-5 md:pt-0 lg:pt-5 gap-[10px]  ">
+          <div className="flex  flex-col  pt-5 md:pt-0 lg:pt-5 gap-[10px]   px-5  ">
             <div className=" flex flex-col gap-[5px] ">
               <h2 className="font-[400] text-[22px] md:text-[28px] lg:text-[22px] font-gilroySemiBold   leading-[100%] tracking-[0.6px] text-Border">Your security system</h2>
               <p className="font-[400] text-[12px]  md:text-[16px] lg:text-[14px] font-gilroyMedium leading-[130%] tracking-[0.6px] text-Border/75 ">Review your personalized protection system designed to keep what matters most safe.</p>
@@ -53,7 +53,7 @@ const itemCount = rows.reduce(
           </div>
           <ShippingInfo isFree={summary.isFreeShipping} cost={summary.shippingCost} />
         </div>
-        <div className="">
+        <div className=" px-5">
           <SatisfactionGuarantee summary={summary} />
           <div className="flex flex-col gap-2">
             <CheckoutButton total={summary.total} itemCount={itemCount}  />

@@ -38,7 +38,7 @@ export default function VariantSelector({ product }) {
   return (
     <div className="flex flex-col gap-3 ">
       <div
-        className="flex flex-wrap gap-1.5  w-full  "
+        className="flex flex-wrap gap-1.5 py-[1px]  w-full  "
         role="radiogroup"
         aria-label={`${product.name} variants`}
       >
@@ -51,7 +51,7 @@ export default function VariantSelector({ product }) {
               role="radio"
               aria-checked={isSelected}
               onClick={() => setSelectedVariantId(variant.id)}
-              className={`flex items-center rounded-[2px] my-[1px] border-[0.5px] text-[10px]  sm:text-[13px] transition-all duration-200 ${isSelected
+              className={`flex items-center rounded-[2px] border  border-[0.5px] text-[10px]  sm:text-[13px] transition-all duration-200 ${isSelected
                 ? "bg-ActiveBG/4 border-ActiveBR px-[3.5px] py-[1px]"
                 : "border-NonActiveBR px-[5px] py-[1px]"
                 }`}

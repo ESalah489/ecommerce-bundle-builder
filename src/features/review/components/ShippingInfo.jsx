@@ -3,7 +3,7 @@ import Shapping from "../../../assets/icons/Shapping.svg";
 export default function ShippingInfo({ isFree, cost }) {
 
   return (
-    <div className="flex items-center justify-between gap-1 pt-5">
+    <div className="flex items-center justify-between gap-1 pt-5   px-5">
       <div className="flex w-[60%] items-center gap-3">
         <div className="grid h-[41px] w-[41px] shrink-0 place-items-center overflow-hidden rounded-lg bg-[#f1f4f8]">
           <img
