@@ -6,7 +6,7 @@ Shoppers pick cameras, a plan, sensors and accessories, and see their total upda
 ## Run it
 
 ```bash
-git clone <your-repo-url>
+git clone <repo-url>
 npm install
 npm run dev
 ```
@@ -27,37 +27,70 @@ Open the URL printed in the terminal (usually http://localhost:5173).
 
 ## Project structure
 
-```
-public/
-  favicon.svg
-  images/products/        cameras, plans, sensors, accessories
-
-src/
-  app/
-    App.jsx
-    AppProviders.jsx
-    ErrorBoundary.jsx
-  assets/icons/           step icons and shipping icon
-  features/
-    bundle-builder/
-      components/         BundleBuilder, ProductGrid, ProductCard,
-                          ProductPrice, VariantSelector
-      context/            BundleContext (reducer + provider)
-      data/               products.json, initialBundle.js
-      hooks/              useBundle
-      utils/              bundleHelpers
-    review/
-      components/         ReviewPanel, ReviewSection, ReviewItem,
-                          ShippingInfo, SatisfactionGuarantee
-    checkout/
-      components/         CheckoutButton
-  shared/
-    components/
-      ui/                 Accordion, QuantityStepper, HighlightWord , Button
-    utils/                constants
-  services/               storageService (localStorage)
-  styles/                 index.css (Tailwind + design tokens)
-  main.jsx
+```text
+security-bundle-builder/
+├── public/
+│   ├── favicon.svg
+│   └── 
+├── src/
+│   ├── app/
+│   │   ├── App.jsx
+│   │   ├── AppProviders.jsx
+│   │   └── ErrorBoundary.jsx
+│   ├── assets/
+│   │   └── fonts/
+            ├──Gilroy
+            ├──TTNorms
+│       └── icons/
+│       └── images/
+│           ├──products/
+│           ├── shapping/
+│   
+│   ├── features/
+│   │   ├── bundle-builder/
+│   │   │   ├── components/
+│   │   │   │   ├── BundleBuilder.jsx
+│   │   │   │   ├── ProductGrid.jsx
+│   │   │   │   ├── ProductCard.jsx
+│   │   │   │   ├── ProductPrice.jsx
+│   │   │   │   └── VariantSelector.jsx
+│   │   │   ├── context/
+│   │   │   │   └── BundleContext.jsx
+│   │   │   ├── data/
+│   │   │   │   ├── products.json
+│   │   │   │   └── initialBundle.js
+│   │   │   ├── hooks/
+│   │   │   │   └── useBundle.js
+│   │   │   └── utils/
+│   │   │       └── bundleHelpers.js
+│   │   ├── review/
+│   │   │   └── components/
+│   │   │       ├── ReviewPanel.jsx
+│   │   │       ├── ReviewSection.jsx
+│   │   │       ├── ReviewItem.jsx
+│   │   │       ├── ShippingInfo.jsx
+│   │   │       └── SatisfactionGuarantee.jsx
+│   │   └── checkout/
+│   │       └── components/
+│   │           └── CheckoutButton.jsx
+│   ├── shared/
+│   │   ├── components/
+│   │   │   └── ui/
+│   │   │       ├── Accordion.jsx
+│   │   │       ├── Button.jsx
+│   │   │       ├── HighlightWord.jsx
+│   │   │       └── QuantityStepper.jsx
+│   │   └── utils/
+│   │       └── constants.js
+│   ├── services/
+│   │   └── storageService.js
+│   ├── styles/
+│   │   └── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
 ```
 
 ## Data
