@@ -23,7 +23,7 @@ export default function ReviewItem({ item }) {
 
   return (
     <div className=" flex items-center justify-between gap-1 md:gap-2 lg:gap-1 ">
-      <div className=" relative  flex items-center  gap-[12px] w-[60%] md:w-full lg:w-[52%]  ">
+      <div className=" relative  flex items-center  gap-[12px] w-[60%] md:w-full lg:w-[53%]  ">
         <div className="grid h-[41px] w-[41px] flex-[0_0_41px] shrink-0 place-items-center overflow-hidden rounded-lg bg-[#f1f4f8]">
           <img src={product.image} className=" object-contain" alt="" onError={(event) => { event.currentTarget.style.display = "none"; }} />
         </div>
@@ -46,7 +46,7 @@ export default function ReviewItem({ item }) {
         )}
 
       </div>
-      <div className="w-[23%]  md:w-fit  lg:w-[23%]">
+      <div className="w-[23%]  md:w-fit  lg:w-[22%]">
         <QuantityStepper value={quantity} className="bg-White !border-0  !text-AfterDisPrice" onChange={updateQuantity} compact ariaLabel={`${product.name} quantity`} />
       </div>
       <div className="flex flex-col  w-[20%] md:w-fit lg:w-[25%] ">
