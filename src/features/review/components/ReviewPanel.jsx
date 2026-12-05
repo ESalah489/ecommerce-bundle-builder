@@ -24,7 +24,10 @@ export default function ReviewPanel() {
     setSaved(didSave);
   };
   const summary = calculateOrderSummary(products, state.selections);
-
+const itemCount = rows.reduce(
+  (sum, section) => sum + section.items.reduce((s, item) => s + item.quantity, 0),
+  0
+);
   return (
     <aside className="sticky top-[15px]  md:rounded-t-[10px] md:rounded-b-[0px] lg:rounded-t-[10px] lg:rounded-b-[10px]   bg-sectionColor px-[15px] sm:px-5 py-[15px] shadow-[0_8px_30px_#1b2c4410]">
       <div className="flex flex-col md:px-[20px] px-0 lg:px-0 md:flex-row lg:flex-col justify-betwee gap-0 lg:gap-0  md:gap-[52px] w-full overflow-hidden">
@@ -53,7 +56,7 @@ export default function ReviewPanel() {
         <div className="">
           <SatisfactionGuarantee summary={summary} />
           <div className="flex flex-col gap-1">
-            <CheckoutButton />
+            <CheckoutButton total={summary.total} itemCount={itemCount}  />
             <button className="flex  underline text-center justify-center " type="button" onClick={saveCurrentBundle}>
               <span className="font-[400] text-[12px] md:text-[14px] items-end font-gilroyRegularItalic  leading-[120%] -tracking-[0.02%] text-smallText">{saved ? "System saved" : "Save my system for later"}</span>
             </button>
